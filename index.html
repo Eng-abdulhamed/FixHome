@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixHome - Home Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏠🔧 FixHome</h1>
+
+<p class="manager-name">
+    تحت  إشراف الباشمهندس عبدالحميد
+</p>
+
+<p data-en="Your Home, Our Responsibility."
+   data-ar="بيتك مسؤوليتنا، وراحتك تهمنا.">
+   بيتك مسؤوليتنا، وراحتك تهمنا.
+</p>
+    </header>
+    <nav class="navbar">
+
+    <a href="#home"
+       data-en="Home"
+       data-ar="الرئيسية">
+       الرئيسية
+    </a>
+
+    <a href="#services"
+       data-en="Services"
+       data-ar="خدماتنا">
+       خدماتنا
+    </a>
+
+    <a href="#request"
+       data-en="Request"
+       data-ar="اطلب خدمة">
+       اطلب خدمة
+    </a>
+
+    <button onclick="changeLanguage()">
+        English
+    </button>
+
+</nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#services">Services</a>
+
+    <a href="#request">Request</a>
+
+    <button onclick="changeLanguage()">
+        العربية
+    </button>
+
+</nav>
+
+   <main id="home">
+
+   </main>
+    <h2 data-en="Welcome to FixHome"
+    data-ar="أهلاً بيك في FixHome">
+    أهلاً بيك في FixHome
+</h2>
+
+<p data-en="We provide professional home maintenance services."
+   data-ar="بنقدم خدمات صيانة منزلية باحترافية.">
+   بنقدم خدمات صيانة منزلية باحترافية.
+</p>
+
+<h3 id="services"
+    data-en="Choose Your Service"
+    data-ar="اختار الخدمة اللي محتاجها">
+    اختار الخدمة اللي محتاجها
+</h3>
+
+    <button onclick="chooseService('Electrician')"
+        data-en="Electrician"
+        data-ar="كهربائي">
+    كهربائي
+</button>
+
+<button onclick="chooseService('Plumber')"
+        data-en="Plumber"
+        data-ar="سباك">
+    سباك
+</button>
+
+</main>
+
+<section class="request" id="request"></section>
+
+    <h2 data-en="Request a Service"
+    data-ar="اطلب خدمة">
+    اطلب خدمة
+</h2>
+<input type="text" id="name"
+placeholder="اسمك"
+data-en="Your Name"
+data-ar="اسمك"
+required>
+   <form id="serviceForm">
+       <input type="tel" id="phone"
+placeholder="رقم تليفونك"
+data-en="Your Phone Number"
+data-ar="رقم تليفونك"
+required>
+
+        <select id="service" required>
+    <option value="" data-en="Choose Service" data-ar="اختار الخدمة">اختار الخدمة</option>
+    <option value="Electrician" data-en="Electrician" data-ar="كهربائي">كهربائي</option>
+    <option value="Plumber" data-en="Plumber" data-ar="سباك">سباك</option>
+</select>
+        <textarea id="problem"
+placeholder="اكتب وصف المشكلة"
+data-en="Describe Your Problem"
+data-ar="اكتب وصف المشكلة"
+required></textarea>
+
+        <textarea id="address"
+placeholder="اكتب عنوانك"
+data-en="Your Address"
+data-ar="اكتب عنوانك"
+required></textarea>
+
+        <button type="submit"
+        data-en="Send Request on WhatsApp"
+        data-ar="إرسال الطلب عبر واتساب">
+    إرسال الطلب عبر واتساب
+</button>
+
+    </form>
+
+</section>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
